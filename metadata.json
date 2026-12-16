@@ -1,0 +1,33 @@
+{
+  "projeto": "O papel da organização financeira na redução do endividamento das famílias brasileiras",
+  "equipe": "TPAE II — PSAE00320 — Equipe 10 — demandante CORECON-PB",
+  "relatorio_base": "E07_equipe10_relatorio_final-2.pdf (15/12/2026)",
+  "data_extracao": "2026-12-15",
+  "execucao_iso": "2026-12-16T01:07:54+00:00",
+  "ambiente": "Google Colab",
+  "python": "3.13.18",
+  "bibliotecas": {
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "requests": "2.34.2"
+  },
+  "observacao_versoes": "Em Colab, as versões são as do runtime; requirements.txt vale para execução local.",
+  "fontes_bcb": {
+    "sgs_29038": "API SGS",
+    "sgs_29035": "API SGS"
+  },
+  "janela": {
+    "inicio": "2023-10",
+    "fim": "2026-09",
+    "observacoes_por_serie": 36
+  },
+  "tabela1_pendente_confirmacao": true,
+  "verificacoes_ok": true,
+  "saidas": [
+    "output/figura2.png",
+    "output/tabela1_paraiba.csv",
+    "output/tabela2_apostas.csv",
+    "output/tabela_bcb.csv",
+    "output/verificacoes.csv"
+  ]
+}

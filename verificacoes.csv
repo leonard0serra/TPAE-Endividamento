@@ -1,0 +1,22 @@
+﻿indicador;calculado;esperado;tolerancia;status
+SGS 29038 — out./2023 (%);30,18;30,18;0,01;OK
+SGS 29038 — set./2026 (%);30,84;30,84;0,01;OK
+SGS 29038 — variação no intervalo (p.p.);0,66;0,66;0,01;OK
+SGS 29038 — variação em 12 meses (p.p.);0,15;0,15;0,01;OK
+SGS 29035 — out./2023 (%);24,7;24,7;0,01;OK
+SGS 29035 — set./2026 (%);26,64;26,64;0,01;OK
+SGS 29035 — variação no intervalo (p.p.);1,94;1,94;0,01;OK
+SGS 29035 — variação em 12 meses (p.p.);1,09;1,09;0,01;OK
+SGS 29038 — pico em jan./2026 (%);31,35;31,35;0,01;OK
+SGS 29038 — máximo da janela (%);31,35;31,35;0,01;OK
+SGS 29035 — jan./2024 (%);23,6;23,6;0,01;OK
+Tabela 1 — Famílias endividadas (%);89,2;89,2;0,1;OK
+Tabela 1 — Famílias com contas em atraso (%);22,5;22,5;0,1;OK
+Tabela 1 — Variação do saldo de crédito (%);12,7;12,7;0,1;OK
+Tabela 1 — Inadimplência da carteira bancária (%);5,0;5,0;0,1;OK
+Procon — 355/2.724 (%);13,0323;13,03;0,1;OK
+Procon — 141/355 (%);39,7183;39,72;0,1;OK
+Procon — 186/355 (%);52,3944;52,39;0,1;OK
+Procon — 244/355 (%);68,7324;68,73;0,1;OK
+BCB — 15,8/114,6 tomadores em risco (%);13,7871;13,8;0,1;OK
+Aproximação 11,6/15,8 (%);73,4177;73,4;0,1;OK
